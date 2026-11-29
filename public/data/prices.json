@@ -9,13 +9,9 @@
       "unit": "1포기",
       "price": 2611,
       "prevWeek": 2300,
-      "prevMonth": 5463,
-      "normalYear": 3350,
+      "prevMonth": 5337,
+      "normalYear": 3363,
       "history": [
-        {
-          "d": "2026-10-19",
-          "p": 5463
-        },
         {
           "d": "2026-10-20",
           "p": 5337
@@ -140,13 +136,9 @@
       "unit": "1개",
       "price": 1846,
       "prevWeek": 1817,
-      "prevMonth": 2220,
-      "normalYear": 2180,
+      "prevMonth": 2190,
+      "normalYear": 2171,
       "history": [
-        {
-          "d": "2026-10-19",
-          "p": 2220
-        },
         {
           "d": "2026-10-20",
           "p": 2190
@@ -271,13 +263,9 @@
       "unit": "1kg",
       "price": 1857,
       "prevWeek": 1792,
-      "prevMonth": 2218,
-      "normalYear": 1988,
+      "prevMonth": 2213,
+      "normalYear": 2007,
       "history": [
-        {
-          "d": "2026-10-19",
-          "p": 2218
-        },
         {
           "d": "2026-10-20",
           "p": 2213
@@ -402,13 +390,9 @@
       "unit": "1kg",
       "price": 3793,
       "prevWeek": 3179,
-      "prevMonth": 4099,
-      "normalYear": 5663,
+      "prevMonth": 4053,
+      "normalYear": 5689,
       "history": [
-        {
-          "d": "2026-10-19",
-          "p": 4099
-        },
         {
           "d": "2026-10-20",
           "p": 4053
@@ -533,13 +517,9 @@
       "unit": "100g",
       "price": 1082,
       "prevWeek": 1064,
-      "prevMonth": 902,
-      "normalYear": 917,
+      "prevMonth": 889,
+      "normalYear": 904,
       "history": [
-        {
-          "d": "2026-10-19",
-          "p": 902
-        },
         {
           "d": "2026-10-20",
           "p": 889
@@ -664,13 +644,9 @@
       "unit": "1개",
       "price": 1884,
       "prevWeek": 1779,
-      "prevMonth": 1166,
-      "normalYear": 1643,
+      "prevMonth": 1177,
+      "normalYear": 1633,
       "history": [
-        {
-          "d": "2026-10-19",
-          "p": 1166
-        },
         {
           "d": "2026-10-20",
           "p": 1177
@@ -795,13 +771,9 @@
       "unit": "10개",
       "price": 12732,
       "prevWeek": 12431,
-      "prevMonth": 6923,
-      "normalYear": 14162,
+      "prevMonth": 6879,
+      "normalYear": 14172,
       "history": [
-        {
-          "d": "2026-10-19",
-          "p": 6923
-        },
         {
           "d": "2026-10-20",
           "p": 6879
@@ -926,13 +898,9 @@
       "unit": "100g",
       "price": 1142,
       "prevWeek": 1210,
-      "prevMonth": 974,
-      "normalYear": 1174,
+      "prevMonth": 963,
+      "normalYear": 1166,
       "history": [
-        {
-          "d": "2026-10-19",
-          "p": 974
-        },
         {
           "d": "2026-10-20",
           "p": 963
@@ -1057,13 +1025,9 @@
       "unit": "1kg",
       "price": 10171,
       "prevWeek": 10487,
-      "prevMonth": 9913,
-      "normalYear": 8860,
+      "prevMonth": 10017,
+      "normalYear": 8890,
       "history": [
-        {
-          "d": "2026-10-19",
-          "p": 9913
-        },
         {
           "d": "2026-10-20",
           "p": 10017
@@ -1188,13 +1152,9 @@
       "unit": "100g",
       "price": 323,
       "prevWeek": 313,
-      "prevMonth": 338,
-      "normalYear": 348,
+      "prevMonth": 337,
+      "normalYear": 349,
       "history": [
-        {
-          "d": "2026-10-19",
-          "p": 338
-        },
         {
           "d": "2026-10-20",
           "p": 337
@@ -1319,13 +1279,9 @@
       "unit": "1kg",
       "price": 4944,
       "prevWeek": 5030,
-      "prevMonth": 4871,
-      "normalYear": 4819,
+      "prevMonth": 4870,
+      "normalYear": 4822,
       "history": [
-        {
-          "d": "2026-10-19",
-          "p": 4871
-        },
         {
           "d": "2026-10-20",
           "p": 4870
@@ -1448,15 +1404,11 @@
       "id": "400-411",
       "name": "사과",
       "unit": "10개",
-      "price": 17616,
+      "price": 17274,
       "prevWeek": 16706,
-      "prevMonth": 17620,
-      "normalYear": 23277,
+      "prevMonth": 17463,
+      "normalYear": 23393,
       "history": [
-        {
-          "d": "2026-10-19",
-          "p": 17620
-        },
         {
           "d": "2026-10-20",
           "p": 17463
@@ -1571,7 +1523,7 @@
         },
         {
           "d": "2026-11-27",
-          "p": 17616
+          "p": 17274
         }
       ]
     },
@@ -1581,13 +1533,9 @@
       "unit": "10개",
       "price": 23723,
       "prevWeek": 23012,
-      "prevMonth": 23674,
-      "normalYear": 27626,
+      "prevMonth": 23696,
+      "normalYear": 27771,
       "history": [
-        {
-          "d": "2026-10-19",
-          "p": 23674
-        },
         {
           "d": "2026-10-20",
           "p": 23696
@@ -1712,13 +1660,9 @@
       "unit": "100g",
       "price": 306,
       "prevWeek": 291,
-      "prevMonth": 318,
+      "prevMonth": 316,
       "normalYear": 295,
       "history": [
-        {
-          "d": "2026-10-19",
-          "p": 318
-        },
         {
           "d": "2026-10-20",
           "p": 316
@@ -1844,12 +1788,8 @@
       "price": 4884,
       "prevWeek": 4919,
       "prevMonth": 4957,
-      "normalYear": 5255,
+      "normalYear": 5262,
       "history": [
-        {
-          "d": "2026-10-19",
-          "p": 4957
-        },
         {
           "d": "2026-10-20",
           "p": 4957
@@ -1975,12 +1915,8 @@
       "price": 2431,
       "prevWeek": 2396,
       "prevMonth": 2475,
-      "normalYear": 2430,
+      "normalYear": 2427,
       "history": [
-        {
-          "d": "2026-10-19",
-          "p": 2475
-        },
         {
           "d": "2026-10-20",
           "p": 2475
