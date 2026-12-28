@@ -8,18 +8,10 @@
       "name": "배추",
       "unit": "1포기",
       "price": 3179,
-      "prevWeek": 3246,
-      "prevMonth": 2466,
-      "normalYear": 4158,
+      "prevWeek": 3251,
+      "prevMonth": 2390,
+      "normalYear": 4172,
       "history": [
-        {
-          "d": "2026-11-16",
-          "p": 2466
-        },
-        {
-          "d": "2026-11-17",
-          "p": 2434
-        },
         {
           "d": "2026-11-18",
           "p": 2390
@@ -131,18 +123,10 @@
       "name": "무",
       "unit": "1개",
       "price": 1870,
-      "prevWeek": 1887,
-      "prevMonth": 1774,
-      "normalYear": 2266,
+      "prevWeek": 1939,
+      "prevMonth": 1762,
+      "normalYear": 2250,
       "history": [
-        {
-          "d": "2026-11-16",
-          "p": 1774
-        },
-        {
-          "d": "2026-11-17",
-          "p": 1766
-        },
         {
           "d": "2026-11-18",
           "p": 1762
@@ -254,18 +238,10 @@
       "name": "양파",
       "unit": "1kg",
       "price": 2420,
-      "prevWeek": 2423,
-      "prevMonth": 2019,
-      "normalYear": 2136,
+      "prevWeek": 2501,
+      "prevMonth": 2124,
+      "normalYear": 2149,
       "history": [
-        {
-          "d": "2026-11-16",
-          "p": 2019
-        },
-        {
-          "d": "2026-11-17",
-          "p": 2080
-        },
         {
           "d": "2026-11-18",
           "p": 2124
@@ -377,18 +353,10 @@
       "name": "파",
       "unit": "1kg",
       "price": 4969,
-      "prevWeek": 4943,
-      "prevMonth": 2956,
-      "normalYear": 6340,
+      "prevWeek": 5087,
+      "prevMonth": 2963,
+      "normalYear": 6454,
       "history": [
-        {
-          "d": "2026-11-16",
-          "p": 2956
-        },
-        {
-          "d": "2026-11-17",
-          "p": 3006
-        },
         {
           "d": "2026-11-18",
           "p": 2963
@@ -500,18 +468,10 @@
       "name": "시금치",
       "unit": "100g",
       "price": 1124,
-      "prevWeek": 1137,
-      "prevMonth": 994,
-      "normalYear": 882,
+      "prevWeek": 1144,
+      "prevMonth": 1022,
+      "normalYear": 885,
       "history": [
-        {
-          "d": "2026-11-16",
-          "p": 994
-        },
-        {
-          "d": "2026-11-17",
-          "p": 1011
-        },
         {
           "d": "2026-11-18",
           "p": 1022
@@ -623,18 +583,10 @@
       "name": "호박",
       "unit": "1개",
       "price": 3091,
-      "prevWeek": 2874,
-      "prevMonth": 1927,
-      "normalYear": 1872,
+      "prevWeek": 2898,
+      "prevMonth": 1906,
+      "normalYear": 1922,
       "history": [
-        {
-          "d": "2026-11-16",
-          "p": 1927
-        },
-        {
-          "d": "2026-11-17",
-          "p": 1931
-        },
         {
           "d": "2026-11-18",
           "p": 1906
@@ -746,18 +698,10 @@
       "name": "오이",
       "unit": "10개",
       "price": 26201,
-      "prevWeek": 19405,
-      "prevMonth": 12721,
-      "normalYear": 14035,
+      "prevWeek": 20391,
+      "prevMonth": 12641,
+      "normalYear": 14437,
       "history": [
-        {
-          "d": "2026-11-16",
-          "p": 12721
-        },
-        {
-          "d": "2026-11-17",
-          "p": 12709
-        },
         {
           "d": "2026-11-18",
           "p": 12641
@@ -869,18 +813,10 @@
       "name": "상추",
       "unit": "100g",
       "price": 1909,
-      "prevWeek": 1347,
-      "prevMonth": 1233,
-      "normalYear": 1047,
+      "prevWeek": 1418,
+      "prevMonth": 1237,
+      "normalYear": 1073,
       "history": [
-        {
-          "d": "2026-11-16",
-          "p": 1233
-        },
-        {
-          "d": "2026-11-17",
-          "p": 1237
-        },
         {
           "d": "2026-11-18",
           "p": 1237
@@ -992,18 +928,10 @@
       "name": "깐마늘(국산)",
       "unit": "1kg",
       "price": 10334,
-      "prevWeek": 10472,
-      "prevMonth": 9703,
-      "normalYear": 9622,
+      "prevWeek": 10934,
+      "prevMonth": 9966,
+      "normalYear": 9661,
       "history": [
-        {
-          "d": "2026-11-16",
-          "p": 9703
-        },
-        {
-          "d": "2026-11-17",
-          "p": 9773
-        },
         {
           "d": "2026-11-18",
           "p": 9966
@@ -1116,17 +1044,9 @@
       "unit": "100g",
       "price": 333,
       "prevWeek": 330,
-      "prevMonth": 335,
-      "normalYear": 375,
+      "prevMonth": 336,
+      "normalYear": 384,
       "history": [
-        {
-          "d": "2026-11-16",
-          "p": 335
-        },
-        {
-          "d": "2026-11-17",
-          "p": 336
-        },
         {
           "d": "2026-11-18",
           "p": 336
@@ -1238,18 +1158,10 @@
       "name": "고구마",
       "unit": "1kg",
       "price": 5279,
-      "prevWeek": 4777,
-      "prevMonth": 4737,
-      "normalYear": 4814,
+      "prevWeek": 4789,
+      "prevMonth": 4792,
+      "normalYear": 4798,
       "history": [
-        {
-          "d": "2026-11-16",
-          "p": 4737
-        },
-        {
-          "d": "2026-11-17",
-          "p": 4742
-        },
         {
           "d": "2026-11-18",
           "p": 4792
@@ -1361,18 +1273,10 @@
       "name": "사과",
       "unit": "10개",
       "price": 16661,
-      "prevWeek": 16546,
-      "prevMonth": 17829,
-      "normalYear": 24102,
+      "prevWeek": 16532,
+      "prevMonth": 17491,
+      "normalYear": 24367,
       "history": [
-        {
-          "d": "2026-11-16",
-          "p": 17829
-        },
-        {
-          "d": "2026-11-17",
-          "p": 17856
-        },
         {
           "d": "2026-11-18",
           "p": 17491
@@ -1484,18 +1388,10 @@
       "name": "배",
       "unit": "10개",
       "price": 26035,
-      "prevWeek": 25326,
-      "prevMonth": 22405,
-      "normalYear": 30680,
+      "prevWeek": 25476,
+      "prevMonth": 22732,
+      "normalYear": 30843,
       "history": [
-        {
-          "d": "2026-11-16",
-          "p": 22405
-        },
-        {
-          "d": "2026-11-17",
-          "p": 22542
-        },
         {
           "d": "2026-11-18",
           "p": 22732
@@ -1607,18 +1503,10 @@
       "name": "바나나",
       "unit": "100g",
       "price": 303,
-      "prevWeek": 292,
-      "prevMonth": 282,
-      "normalYear": 292,
+      "prevWeek": 293,
+      "prevMonth": 278,
+      "normalYear": 291,
       "history": [
-        {
-          "d": "2026-11-16",
-          "p": 282
-        },
-        {
-          "d": "2026-11-17",
-          "p": 277
-        },
         {
           "d": "2026-11-18",
           "p": 278
@@ -1731,17 +1619,9 @@
       "unit": "1개",
       "price": 4934,
       "prevWeek": 4875,
-      "prevMonth": 4933,
-      "normalYear": 5146,
+      "prevMonth": 4939,
+      "normalYear": 5116,
       "history": [
-        {
-          "d": "2026-11-16",
-          "p": 4933
-        },
-        {
-          "d": "2026-11-17",
-          "p": 4933
-        },
         {
           "d": "2026-11-18",
           "p": 4939
@@ -1854,17 +1734,9 @@
       "unit": "1봉",
       "price": 2431,
       "prevWeek": 2428,
-      "prevMonth": 2402,
-      "normalYear": 2484,
+      "prevMonth": 2396,
+      "normalYear": 2477,
       "history": [
-        {
-          "d": "2026-11-16",
-          "p": 2402
-        },
-        {
-          "d": "2026-11-17",
-          "p": 2402
-        },
         {
           "d": "2026-11-18",
           "p": 2396
